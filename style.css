@@ -7,8 +7,18 @@
     font-family: Mojangles;
     src: url(wp-content/fonts/Mojangles.ttf);
 }
+@font-face {
+    font-family: AllerLight;
+    src: url(wp-content/fonts/Aller-Light.ttf);
+}
+
+@font-face {
+    font-family: AllerRegular;
+    src: url(wp-content/fonts/Aller-Regular.ttf);
+}
+
 .title {
-    font-family: Mojangles;
+    font-family: AllerRegular;
     font-size: 200%;
     color: whitesmoke;
     display: flex;
